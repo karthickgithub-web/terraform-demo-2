@@ -3,8 +3,7 @@ resource "aws_key_pair" "ssh_key" {
   public_key = var.ssh_key
 
   tags = {
-    project = var.project
+    Project = var.project
     ID      = var.lab_id
   }
-
 }
